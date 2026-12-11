@@ -4,8 +4,8 @@ go 1.27.1
 
 require (
 	github.com/go-chi/chi/v5 v5.3.2
-	github.com/go-playground/form/v4 v4.3.0
-	github.com/golang-migrate/migrate/v4 v4.19.1
+	github.com/go-playground/form/v4 v4.5.1
+	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/gorilla/sessions v1.4.0
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/justinas/nosurf v1.2.0
@@ -15,7 +15,7 @@ require (
 	github.com/wneessen/go-mail v0.8.1
 	golang.org/x/crypto v0.56.0
 	golang.org/x/exp v0.0.0-20251009144603-d2f985daa21b
-	golang.org/x/text v0.41.0
+	golang.org/x/text v0.44.0
 )
 
 require (
